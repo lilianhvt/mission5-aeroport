@@ -29,16 +29,6 @@ Le dossier `/srv/valmont` a été créé et des commandes de configuration des p
 La commande `apt update` a abouti et le paquet `acl` a été installé. 
 Au moment du contrôle, `/var/log/syslog` était absent et `rsyslog` n’était pas installé. Le nombre de 1 503 lignes observé correspondait à une commande utilisant `journalctl` : ce n’est pas le nombre de lignes de `/var/log/syslog`.
 
-## Sauvegarde
-
-Une archive nommée `valmont_20261125_161208.tar.gz` a été créée et son contenu listé comprend `valmont/test.txt`. La sauvegarde se trouvait dans `/var/backups/valmont/`. Le chemin attendu dans le script de référence était `/srv/valmont/backups`
-
-
-## Monitoring et planification
-
-Deux relevés manuels apparaissent dans `monitor.txt`, aux heures `16:31:07` et `16:35:32`. Ils comprennent des informations sur l’espace disque et la charge système.
-
-Une modification de crontab est visible, mais les éléments disponibles ne permettent pas de confirmer que la tâche automatique est correctement installée et qu’elle s’est exécutée périodiquement. Les valeurs de charge système représentent des moyennes sur 1, 5 et 15 minutes ; ce ne sont pas des pourcentages d’utilisation du processeur.
 
 ## Connexion SSH à GitHub
 

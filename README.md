@@ -52,6 +52,19 @@ J’ai ajouté une capture montrant le test de connexion SSH à GitHub. Elle pro
 
 Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
 
+## Récapitulatif des manipulations
+
+| Domaine | Manipulation réalisée ou observée | État |
+|---|---|---|
+| Système | Debian GNU/Linux 12 et nom d’hôte `debianAP` | Confirmé |
+| SSH | Service SSH démarré et à l’écoute sur le port 22 | Confirmé côté serveur |
+| Comptes | Création de `admin-valmont`, `staff1` et `staff2` | Réalisée ; vérifications des groupes incomplètes |
+| Droits et ACL | Création de `/srv/valmont` et commandes de permissions/ACL | Résultats complets à vérifier |
+| Mises à jour | `apt update` et installation du paquet `acl` | Confirmé |
+| Journaux | Consultation du journal avec `journalctl` | Confirmé ; `rsyslog` reste à vérifier |
+| Sauvegarde | Création de `valmont_20261125_161208.tar.gz` | Archive observée ; restauration à vérifier |
+| Monitoring | Deux relevés ajoutés à `monitor.txt` | Confirmé ; automatisation cron à vérifier |
+
 ## Vérifications restantes
 
 Les éléments disponibles ne permettent pas encore de confirmer :

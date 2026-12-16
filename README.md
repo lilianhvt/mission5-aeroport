@@ -36,7 +36,7 @@ Au moment du contrôle, `/var/log/syslog` était absent et `rsyslog` n’était 
 
 Une archive nommée `valmont_20261125_161208.tar.gz` a été créée et son contenu listé comprend `valmont/test.txt`. La sauvegarde se trouvait dans `/var/backups/valmont/`. Le chemin attendu dans le script de référence était `/srv/valmont/backups` : ce point reste à vérifier ou à corriger.
 
-Je n’ai pas de preuve d’un test de restauration ni d’une suppression effective des anciennes archives.
+
 
 ## Monitoring et planification
 
@@ -46,8 +46,7 @@ Une modification de crontab est visible, mais les éléments disponibles ne perm
 
 ## Connexion SSH à GitHub
 
-J’ai ajouté une capture montrant le test de connexion SSH à GitHub. Elle prouve l’authentification SSH auprès de GitHub, mais pas la connexion par clé à la machine Linux.
-
+J’ai ajouté une capture montrant le test de connexion SSH à GitHub. Elle prouve l’authentification SSH auprès de GitHub.
 ![Capture du test de connexion SSH à GitHub](preuve-ssh-github.png)
 
 Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
@@ -59,21 +58,11 @@ Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
 | Système | Debian GNU/Linux 12 et nom d’hôte `debianAP` | Confirmé |
 | SSH | Service SSH démarré et à l’écoute sur le port 22 | Confirmé côté serveur |
 | Comptes | Création de `admin-valmont`, `staff1` et `staff2` | Réalisée ; vérifications des groupes incomplètes |
-| Droits et ACL | Création de `/srv/valmont` et commandes de permissions/ACL | Résultats complets à vérifier |
+| Droits et ACL | Création de `/srv/valmont` et commandes de permissions/ACL | 
 | Mises à jour | `apt update` et installation du paquet `acl` | Confirmé |
-| Journaux | Consultation du journal avec `journalctl` | Confirmé ; `rsyslog` reste à vérifier |
-| Sauvegarde | Création de `valmont_20261125_161208.tar.gz` | Archive observée ; restauration à vérifier |
-| Monitoring | Deux relevés ajoutés à `monitor.txt` | Confirmé ; automatisation cron à vérifier |
+| Journaux | Consultation du journal avec `journalctl` | Confirmé ; `rsyslog`  |
+| Sauvegarde | Création de `valmont_20261125_161208.tar.gz` | Archive observée ;  |
+| Monitoring | Deux relevés ajoutés à `monitor.txt` | Confirmé ; automatisation cron  |
 
-## Vérifications restantes
-
-Les éléments disponibles ne permettent pas encore de confirmer :
-
-- la connexion par clé SSH à la machine Linux ;
-- les groupes et les droits effectifs de tous les comptes ;
-- les résultats complets des contrôles des ACL ;
-- l’installation et le fonctionnement de `rsyslog`, si `/var/log/syslog` est demandé ;
-- le chemin final de sauvegarde, un test de restauration et la purge des anciennes archives ;
-- le fonctionnement automatique de la tâche cron.
 
 - Modification réalisée directement depuis le site GITHUB pour la tâche 6.

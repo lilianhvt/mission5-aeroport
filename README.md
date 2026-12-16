@@ -9,10 +9,8 @@ J’ai réalisé un compte rendu de la Mission 5 à partir des manipulations et 
 - [Environnement et SSH](#environnement-et-ssh)
 - [Comptes, groupes et droits](#comptes-groupes-et-droits)
 - [Mise à jour et journaux](#mise-à-jour-et-journaux)
-- [Sauvegarde](#sauvegarde)
-- [Monitoring et planification](#monitoring-et-planification)
 - [Connexion SSH à GitHub](#connexion-ssh-à-github)
-- [Vérifications restantes](#vérifications-restantes)
+- [Modification depuis github ](#Modification-depuis-Github)
 
 ## Environnement et SSH
 
@@ -47,6 +45,13 @@ Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
 | `git push` | Envoyer le commit sur GitHub |
 | `git pull` | Récupérer sur mon ordinateur la modification faite sur GitHub |
 
+
+
+
+
+
+
+
 | Domaine | Manipulation réalisée  | État |
 |---|---|---|
 | Système | Debian GNU/Linux 12 et nom d’hôte `debianAP` | Confirmé |
@@ -58,5 +63,5 @@ Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
 | Sauvegarde | Création de `valmont_20261125_161208.tar.gz` | Archive observée ;  |
 | Monitoring | Deux relevés ajoutés à `monitor.txt` | Confirmé ; automatisation cron  |
 
-
+## Modification depuis Github 
 - Modification réalisée directement depuis le site GITHUB pour la tâche 6.

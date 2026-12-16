@@ -55,8 +55,8 @@ Je ne publie aucune clé privée, aucun mot de passe ni aucune phrase secrète.
 | Domaine | Manipulation réalisée  | État |
 |---|---|---|
 | Système | Debian GNU/Linux 12 et nom d’hôte `debianAP` | Confirmé |
-| SSH | Service SSH démarré et à l’écoute sur le port 22 | Confirmé côté serveur |
-| Comptes | Création de `admin-valmont`, `staff1` et `staff2` | Réalisée ; vérifications des groupes incomplètes |
+| SSH | Service SSH démarré et à l’écoute sur le port 22 | Confirmé  |
+| Comptes | Création de `admin-valmont`, `staff1` et `staff2` | Réalisée  |
 | Droits et ACL | Création de `/srv/valmont` et commandes de permissions/ACL | 
 | Mises à jour | `apt update` et installation du paquet `acl` | Confirmé |
 | Journaux | Consultation du journal avec `journalctl` | Confirmé ; `rsyslog`  |

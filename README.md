@@ -75,3 +75,5 @@ Les éléments disponibles ne permettent pas encore de confirmer :
 - l’installation et le fonctionnement de `rsyslog`, si `/var/log/syslog` est demandé ;
 - le chemin final de sauvegarde, un test de restauration et la purge des anciennes archives ;
 - le fonctionnement automatique de la tâche cron.
+
+- Modification réalisée directement depuis le site GITHUB pour la tâche 6.
